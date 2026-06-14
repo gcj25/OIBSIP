@@ -7,7 +7,7 @@
 
 ## 🖼️ Preview
 
-![WeatherNow Screenshot](task1_weather%20app/screenshot.png)
+![WeatherNow Screenshot](screenshot.png)
 
 ---
 
@@ -32,12 +32,12 @@
 ## 📁 Project Structure
 
 ```
-Task1_Weather-app/
-│
-├── index.html      ← App structure and layout
-├── style.css       ← Dark dashboard UI styles
-├── script.js       ← API logic and DOM updates
-└── README.md       ← Project documentation
+task1_weather app/
+├── index.html        ← App structure and layout
+├── style.css         ← Dark dashboard UI styles
+├── script.js         ← API logic and DOM updates
+├── screenshot.png    ← App preview image
+└── README.md         ← Project documentation
 ```
 
 ---
@@ -48,85 +48,46 @@ Task1_Weather-app/
 2. Click **Sign Up** (it's free)
 3. Verify your email address
 4. Go to **My Profile → API Keys**
-5. Copy the default API key (it activates within ~15 minutes)
+5. Copy the default API key (activates within ~15 minutes)
 
 ---
 
 ## 🚀 Step 2 – Run the Project Locally
 
-1. **Download or clone** this repository:
+1. Clone this repository:
    ```bash
    git clone https://github.com/gcj25/OIBSIP.git
-   cd Task1_Weather-app
    ```
 
-2. Open `script.js` and replace the placeholder on **line 13**:
+2. Open `script.js` and replace line 4:
    ```javascript
-   // BEFORE
-   const API_KEY = "YOUR_API_KEY_HERE";
-
-   // AFTER
-   const API_KEY = "a1b2c3d4e5f6...your-actual-key";
+   const API_KEY = "YOUR_API_KEY_HERE"; // paste your key here
    ```
 
-3. Open `index.html` in your browser:
-   - Double-click `index.html`, **OR**
-   - Use the **Live Server** extension in VS Code (recommended)
+3. Open `index.html` in your browser (or use Live Server in VS Code)
 
 ---
 
-## 🌐 Step 3 – Deploy on GitHub Pages
+## 🌐 Step 3 – Live Demo
 
-1. Push the project to a GitHub repository:
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit – WeatherNow App"
-   git branch -M main
-   git remote add origin https://github.com/gcj25/OIBSIP.git
-   git push -u origin main
-   ```
-
-2. Go to your repo on GitHub → **Settings → Pages**
-
-3. Under **Source**, select:
-   - Branch: `main`
-   - Folder: `/ (root)`
-   - Click **Save**
-
-4. Your live URL will appear:  
-   `https://gcj25.github.io/OIBSIP/Task1_Weather-app`
+🔗 **[https://gcj25.github.io/OIBSIP/task1_weather%20app/](https://gcj25.github.io/OIBSIP/task1_weather%20app/)**
 
 ---
 
 ## 🛠️ Tech Stack
 
-- **HTML5** – Semantic markup
-- **CSS3** – Custom Properties, Flexbox, Grid, Animations
+- **HTML5** – Semantic structure
+- **CSS3** – Flexbox, Grid, Animations, CSS Variables
 - **JavaScript (ES6+)** – Fetch API, Async/Await, DOM Manipulation
 - **OpenWeatherMap API** – Real-time weather data
 
 ---
 
-## 📡 API Used
+## 📡 API Details
 
-**OpenWeatherMap – Current Weather Data**
-- Endpoint: `https://api.openweathermap.org/data/2.5/weather`
-- Free tier: 60 calls/minute, 1,000,000 calls/month
-- Docs: [https://openweathermap.org/current](https://openweathermap.org/current)
-
-**Sample API Response Fields Used:**
-```json
-{
-  "name": "Mumbai",
-  "sys": { "country": "IN", "sunrise": 1234567890, "sunset": 1234567890 },
-  "main": { "temp": 30, "feels_like": 34, "humidity": 80, "pressure": 1012 },
-  "weather": [{ "description": "scattered clouds", "icon": "03d" }],
-  "wind": { "speed": 4.5 },
-  "visibility": 6000,
-  "timezone": 19800
-}
-```
+- **Endpoint:** `https://api.openweathermap.org/data/2.5/weather`
+- **Free tier:** 60 calls/minute, 1,000,000 calls/month
+- **Docs:** [openweathermap.org/current](https://openweathermap.org/current)
 
 ---
 
@@ -134,7 +95,8 @@ Task1_Weather-app/
 
 **Grace Catherine J**  
 OIBSIP Web Development Intern  
-[GitHub](https://github.com/gcj25) 
+[GitHub](https://github.com/gcj25)
+
 ---
 
 ## 📄 License

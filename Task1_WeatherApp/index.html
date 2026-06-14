@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WeatherNow</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1><i class="fa-solid fa-cloud-sun"></i> WeatherNow</h1>
+    <p>Real-time weather at your fingertips</p>
+  </header>
+
+  <main>
+    <!-- Search Bar -->
+    <div class="search-box">
+      <input id="cityInput" type="text" placeholder="Enter city name..." autocomplete="off" />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <!-- Error -->
+    <p id="errorMsg" class="hidden error">⚠️ City not found. Please try again.</p>
+
+    <!-- Loader -->
+    <div id="loader" class="hidden loader">
+      <div class="spinner"></div>
+      <p>Fetching data...</p>
+    </div>
+
+    <!-- Weather Card -->
+    <div id="weatherCard" class="hidden card">
+      <div class="card-top">
+        <div>
+          <h2 id="cityName"></h2>
+          <p id="currentDate"></p>
+        </div>
+        <img id="weatherIcon" src="" alt="icon" />
+      </div>
+      <h1 id="temperature"></h1>
+      <p id="feelsLike"></p>
+      <p id="weatherCondition"></p>
+      <hr />
+      <div class="stats">
+        <div><i class="fa-solid fa-droplet"></i><span id="humidity"></span><small>Humidity</small></div>
+        <div><i class="fa-solid fa-wind"></i><span id="windSpeed"></span><small>Wind</small></div>
+        <div><i class="fa-solid fa-eye"></i><span id="visibility"></span><small>Visibility</small></div>
+        <div><i class="fa-solid fa-sun"></i><span id="sunrise"></span><small>Sunrise</small></div>
+        <div><i class="fa-solid fa-moon"></i><span id="sunset"></span><small>Sunset</small></div>
+        <div><i class="fa-solid fa-gauge"></i><span id="pressure"></span><small>Pressure</small></div>
+      </div>
+    </div>
+
+    <!-- Default Placeholder -->
+    <div id="placeholder" class="placeholder">
+      <i class="fa-solid fa-earth-asia"></i>
+      <p>Search a city to see weather.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>Powered by <a href="https://openweathermap.org" target="_blank">OpenWeatherMap</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -7,7 +7,7 @@
 
 ## 🖼️ Preview
 
-![WeatherNow Screenshot](screenshot.png)
+![WeatherNow Screenshot](task1_weather%20app/screenshot.png)
 
 ---
 
@@ -32,7 +32,7 @@
 ## 📁 Project Structure
 
 ```
-weather-app/
+Task1_Weather-app/
 │
 ├── index.html      ← App structure and layout
 ├── style.css       ← Dark dashboard UI styles
@@ -56,8 +56,8 @@ weather-app/
 
 1. **Download or clone** this repository:
    ```bash
-   git clone https://github.com/gcj25/weather-app.git
-   cd weather-app
+   git clone https://github.com/gcj25/OIBSIP.git
+   cd Task1_Weather-app
    ```
 
 2. Open `script.js` and replace the placeholder on **line 13**:
@@ -83,7 +83,7 @@ weather-app/
    git add .
    git commit -m "Initial commit – WeatherNow App"
    git branch -M main
-   git remote add origin https://github.com/gcj25/weather-app.git
+   git remote add origin https://github.com/gcj25/OIBSIP.git
    git push -u origin main
    ```
 
@@ -95,7 +95,7 @@ weather-app/
    - Click **Save**
 
 4. Your live URL will appear:  
-   `https://gcj25.github.io/weather-app/`
+   `https://gcj25.github.io/OIBSIP/Task1_Weather-app`
 
 ---
 
